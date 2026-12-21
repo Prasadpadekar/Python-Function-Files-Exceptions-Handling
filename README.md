@@ -4,7 +4,7 @@ Python Functions, Files & Exception Handling
 
 This repository contains my Python internship practicals and learning activities for Module 02.
 
-Topics Covered
+Topics  Covered
 
 - Python Functions
 - Parameters and Return Values
