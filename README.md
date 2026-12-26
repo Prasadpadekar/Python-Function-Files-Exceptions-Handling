@@ -45,3 +45,34 @@ GitHub: https://github.com/Prasadpadekar
 ---
 
 Learning Python step by step through practical internship tasks.
+Module 04: Python Data & APIs
+Project: Sales Data Analysis Application
+
+Objective: To analyze sales data using Python libraries and generate meaningful insights through data analysis and visualization.
+
+Technologies Used
+Python
+NumPy
+Pandas
+Matplotlib
+Seaborn
+Key Features
+Dataset creation and exploration
+Data cleaning and preprocessing
+Duplicate and missing value checking
+Sales analysis
+Category-wise sales analysis
+Data visualization using charts
+CSV report generation
+Project Files
+Python_Data_Analysis_Application.ipynb
+cleaned_sales_data.csv
+sales_analysis_report.csv
+Project Results
+Total Revenue: 40,300
+Average Sales: 4,030
+Highest Sale: 8,000
+Lowest Sale: 1,500
+Total Transactions: 10
+
+Note: This project uses a sample sales dataset created for learning and demonstration purposes.
